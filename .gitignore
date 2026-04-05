@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+.env
+
+# OS
+.DS_Store
+
+# Local agent state
+.pi/
+
+# Large artifacts / weights
+checkpoints/
+ple_weights/
+offload_cache/
+
+# From-scratch training outputs
+ple_fromscratch/runs/
+ple_fromscratch/runs_real/
+ple_fromscratch/runs_smoke/
+
+# Generic ML artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Keep notebooks and docs tracked
+!*.ipynb
+!*.md
